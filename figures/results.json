@@ -1,0 +1,93 @@
+{
+  "rows": [
+    [
+      "camera_gauss.png",
+      "Step 1",
+      "3x3 Gaussian (sigma=0.8)",
+      "PSNR",
+      28.03
+    ],
+    [
+      "camera_sp.png",
+      "Step 2",
+      "3x3 median",
+      "PSNR",
+      30.15
+    ],
+    [
+      "camera_blur.npy",
+      "Step 3",
+      "Figure 2, K = 0",
+      "PSNR",
+      283.2
+    ],
+    [
+      "camera_blur_noise.npy",
+      "Step 4",
+      "Figure 2, K = 0",
+      "PSNR",
+      7.54
+    ],
+    [
+      "camera_blur_noise.npy",
+      "Step 4",
+      "Figure 2, K = 0.01",
+      "PSNR",
+      25.3
+    ],
+    [
+      "camera_blur_noise.npy",
+      "Step 4",
+      "Figure 2, K = 0.03",
+      "PSNR",
+      26.36
+    ],
+    [
+      "camera_blur_noise.npy",
+      "Step 4",
+      "Figure 2, K = 0.05",
+      "PSNR",
+      25.52
+    ],
+    [
+      "camera_blur_noise.npy",
+      "Step 4",
+      "Figure 2, K = 0.1",
+      "PSNR",
+      22.93
+    ]
+  ],
+  "all_filters": {
+    "step1": {
+      "3x3 averaging": 27.42,
+      "3x3 Gaussian (sigma=0.8)": 28.03,
+      "3x3 median": 26.95,
+      "5x5 averaging": 26.21,
+      "5x5 Gaussian (sigma=1.1)": 27.81,
+      "5x5 median": 26.84
+    },
+    "step2": {
+      "3x3 averaging": 24.94,
+      "3x3 Gaussian (sigma=0.8)": 24.69,
+      "3x3 median": 30.15,
+      "5x5 averaging": 25.14,
+      "5x5 Gaussian (sigma=1.1)": 25.78,
+      "5x5 median": 27.86
+    }
+  },
+  "noisy_psnr_step1": 22.41,
+  "step1": {
+    "chosen": "3x3 Gaussian (sigma=0.8)",
+    "rejected": "5x5 median"
+  },
+  "noisy_psnr_step2": 17.81,
+  "step2": {
+    "chosen": "3x3 median",
+    "rejected": "3x3 Gaussian (sigma=0.8)"
+  },
+  "H_check_maxabs": 1.4210854715202004e-13,
+  "min_abs_H": 0.0019896210057729243,
+  "blur_psnr_step3": 21.32,
+  "blur_noise_psnr_step4": 21.24,
+  "step4_bestK": 0.03
+}
